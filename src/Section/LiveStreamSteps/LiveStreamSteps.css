@@ -1,0 +1,62 @@
+.live-stream-steps {
+  margin-bottom: 40px;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.step-card {
+  background-color: #1f2122;
+  border: 1px solid #27292a;
+  border-radius: 20px;
+  padding: 24px;
+}
+
+.step-icon {
+  font-size: 28px;
+  margin-bottom: 14px;
+}
+
+.step-card h5 {
+  color: #ffffff;
+  font-size: 17px;
+  margin: 0 0 10px;
+}
+
+.step-card p {
+  color: #888888;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.steps-action {
+  text-align: center;
+  margin-top: 28px;
+}
+
+.pink-btn {
+  display: inline-block;
+  background-color: #ec6090;
+  color: #ffffff;
+  padding: 10px 24px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.pink-btn:hover {
+  background-color: #ffffff;
+  color: #ec6090;
+}
+
+@media (max-width: 992px) {
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+}

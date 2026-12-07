@@ -1,0 +1,8 @@
+.section-wrapper {
+  background-color: #27293a;
+  border-radius: 25px;
+  padding: 30px;
+  margin-bottom: 30px;
+  width: 100%;
+  box-sizing: border-box;
+}

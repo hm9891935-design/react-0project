@@ -1,0 +1,5 @@
+.main-cotainer {
+    padding: var(--padding-primary);
+    background-color: var(--color-darck);
+    border-radius: var(--border-redius-primary);
+}

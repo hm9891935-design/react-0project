@@ -1,0 +1,19 @@
+.cyborg-navbar {
+    min-height: 100px;
+}
+.profile-header-btn {
+  background-color: #27292a;
+  color: #ffffff !important;
+  padding: 6px 16px !important;
+  border-radius: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: 0.3s;
+}
+
+.profile-header-btn:hover,
+.profile-header-btn.active {
+  background-color: #ec6090;
+  color: #ffffff !important;
+}

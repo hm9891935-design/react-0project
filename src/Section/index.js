@@ -1,0 +1,10 @@
+export { default as Header } from './Header/Header';
+export { default as Footer } from './Footer/Footer';
+export { default as Hero } from './Hero/Hero';
+export { default as MostPopular } from './MostPopular/MostPopular';
+export { default as Gaminglibraray } from './Gaminglibraray/Gaminglibraray';
+export { default as FeaturedGames } from './FeaturedGames/FeaturedGames';
+export { default as LiveStreamSteps } from './LiveStreamSteps/LiveStreamSteps';
+export { default as PopularStreams } from './PopularStreams/PopularStreams';
+export { default as GameDetailsSection } from './GameDetailsSection/GameDetailsSection';
+export { default as LiveStreamsSection } from './LiveStreamsSection/LiveStreamsSection';

@@ -1,0 +1,77 @@
+.section-wrapper {
+  background-color: #1f2125; /* أو استخدم var(--color-darkest) إن كان معرفاً لديك */
+  border-radius: 23px;
+  padding: 30px;
+  margin-top: 60px;
+}
+.section-header h4 {
+  font-size: 36px;
+  font-weight: var(--font-weight-bold); 
+}
+.most-popular-wrapper { /* استبدل هذا بالاسم الصحيح في كودك */
+  display: flex; /* هذا السطر السحري! */
+  flex-wrap: wrap; /* لجعلها تنزل لسطر جديد إذا لم تكفِ المساحة */
+  justify-content: space-between; /* لترك مسافة بين البطاقات (اختياري) */
+  gap: 20px; /* لترك مسافة محددة (اختياري) */
+}
+/* MostPopular.css */
+
+.most-popular-items {
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr) !important; /* 4 أعمدة متساوية تماماً */
+  gap: 15px !important; /* تقليل المسافة قليلاً لضمان عدم النزول للأسفل */
+  width: 100% !important;
+  box-sizing: border-box;
+}
+
+.most-popular-item {
+  background-color: #27292a;
+  padding: 15px 10px; /* تقليل الـ padding قليلاً ليتسع الكارت بسهولة */
+  border-radius: 23px;
+  box-sizing: border-box;
+  width: 100% !important;
+}
+
+.most-popular-item img {
+  width: 100%;
+  border-radius: 23px;
+}
+
+.most-popular-item-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.most-popular-item-title {
+  font-size: 15px;
+  color: #fff;
+  margin: 0;
+}
+
+.most-popular-item-title span {
+  font-size: 14px;
+  color: #666;
+  font-weight: normal;
+}
+
+.most-popular-item-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: right;
+}
+
+.most-popular-item-content ul li {
+  font-size: 14px;
+  color: #fff;
+}
+
+.most-popular-item-content ul li:first-child i {
+  color: yellow;
+}
+
+.most-popular-item-content ul li:last-child i {
+  color: #ec6090;
+}

@@ -1,0 +1,24 @@
+.Gaming-libraray-card {
+    flex: 1 1 100%;
+} 
+
+.Gaming-libraray-card ul {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--color-primary);
+    padding:  calc(var(--padding-primary) / 2 )0;
+}
+.Gaming-libraray-card h4 {
+    font-size: 1rem;
+}
+
+.Gaming-libraray-card {
+  color: #ffffff;
+}
+
+.Gaming-libraray-card h4,
+.Gaming-libraray-card span,
+.Gaming-libraray-card p,
+.Gaming-libraray-card li {
+  color: #ffffff;
+}
